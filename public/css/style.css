@@ -1,0 +1,30 @@
+.people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.person-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 0;
+  background: white;
+}
+
+.person-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  border-radius: 4px;
+}
+
+.person-card h3 {
+  margin-top: 0.8rem;
+  margin-bottom: 0.3rem;
+}
+
+.person-card p {
+  margin: 0.2rem 0;
+}
