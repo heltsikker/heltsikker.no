@@ -5,26 +5,25 @@
 }
 
 .person-card {
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  padding: 1rem;
   margin: 0;
-  background: white;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
 }
 
 .person-card img {
+  height: 200px;
   width: 100%;
-  aspect-ratio: 1 / 1;
   object-fit: cover;
   display: block;
-  border-radius: 4px;
 }
 
-.person-card h3 {
-  margin-top: 0.8rem;
-  margin-bottom: 0.3rem;
+.person-card figcaption {
+  margin-top: 1rem;
+  text-align: left;
 }
 
-.person-card p {
-  margin: 0.2rem 0;
+.person-card figcaption strong,
+.person-card figcaption span {
+  display: block;
 }
