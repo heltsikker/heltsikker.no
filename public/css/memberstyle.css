@@ -27,3 +27,7 @@
 .person-card span {
   display: block;
 }
+
+body {
+  background: black;
+}
