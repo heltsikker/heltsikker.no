@@ -1,34 +1,29 @@
 .people-grid {
-  display: grid !important;
+  display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 2rem;
-  align-items: start;
 }
 
-.people-grid .person-card {
-  display: flex !important;
-  flex-direction: column !important;
-  margin: 0 !important;
+.person-card {
+  display: block;
+  margin: 0;
   padding: 1rem;
   border: 1px solid #ccc;
-  box-sizing: border-box;
 }
 
-.people-grid .person-card img {
-  width: 100% !important;
-  height: 200px !important;
-  max-width: none !important;
+.person-card img {
+  display: block;
+  width: 100%;
+  height: 200px;
   object-fit: cover;
-  display: block !important;
 }
 
-.people-grid .person-card figcaption {
-  display: block !important;
+.person-card figcaption {
+  display: block;
   margin-top: 1rem;
-  text-align: left;
 }
 
-.people-grid .person-card figcaption strong,
-.people-grid .person-card figcaption span {
-  display: block !important;
+.person-card strong,
+.person-card span {
+  display: block;
 }
