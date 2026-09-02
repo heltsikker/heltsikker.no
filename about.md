@@ -15,7 +15,7 @@ Du kan finne oss på
   <a href="https://www.linkedin.com/company/helt-sikker/?viewAsMember=true">
     <img src="/public/linkedin.png" height="45">
   </a>
-  <a href="https://discord.gg/Ch4RyzwJBs">
+  <a href="https://discord.gg/pS6cXWVEvu">
     <img src="/public/discord.png" height="45">
   </a>
   <a href="https://www.instagram.com/heltsikker_bergen/">
