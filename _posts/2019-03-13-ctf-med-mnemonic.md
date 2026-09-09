@@ -2,8 +2,7 @@
 title: "CTF med Mnemonic"
 date: "2019-03-13"
 categories: 
-  - "arrangement"
-  - "mnemonic"
+  - "ukategorisert"
 ---
 
 30\. mars arrangerer Mnemonic i samarbeid med Helt Sikker CTF for UiB-studenter. Dette blir en dag fylt med lek, konkurranse, lærdom og premier! Her får du lære av bransjens beste og samtidig ha muligheten til å vinne heder og ære! Hold av dagen og ta med PC-en så er du så forberedt man kan bli! Nivået vil være  blandet, så her er det noe for alle – uansett om man kan mye, litt eller ingenting!  
