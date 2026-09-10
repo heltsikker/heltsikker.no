@@ -1,6 +1,6 @@
 ---
 title: "Nybegynner CTF!"
-date: "2026-09-18"
+date: "2026-09-09"
 categories: 
   - "ukategorisert"
 ---
