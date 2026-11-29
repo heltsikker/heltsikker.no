@@ -1,7 +1,10 @@
-title 	Julekalender 2026 - luke 1
-date 	2026-11-29
-categories 	ukategorisert
-author 	Jasmin og Tor
+---
+title: 	"Julekalender 2026 - luke 1"
+date: 	"2026-11-29"
+categories:
+  - "ukategorisert"
+author: 	"Jasmin og Tor"
+---
 
 Her er første luke:
 
