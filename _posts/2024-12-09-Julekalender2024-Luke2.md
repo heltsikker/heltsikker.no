@@ -10,4 +10,4 @@ categories:
 Solution week 1:
 HSCTF{north_pole_alaska}"
 
-[Santas_bag.zip](/public/julekalender/Santas_bag.zip)
+[Santas_bag.zip](/public/julekalender_24/Santas_bag.zip)
